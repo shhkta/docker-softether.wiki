@@ -1,1 +1,1 @@
-docker run -itd --net host --name softether shhkta/softether /bin/bash
+docker run -itd -p 443:443/tcp -p 992:992/tcp -p 1194:1194/tcp -p 1194:1194/udp -p 5555:5555/tcp -p 500:500/udp -p 4500:4500/udp --name softether shhkta/softether
