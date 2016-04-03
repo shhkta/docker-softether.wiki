@@ -1,1 +1,1 @@
-Welcome to the docker-softether wiki!
+docker run -itd --net host --name softether shhkta/softether /bin/bash
